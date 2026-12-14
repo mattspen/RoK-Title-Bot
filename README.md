@@ -46,7 +46,7 @@ The **Rise of Kingdoms Title Oracle** is a Discord bot designed to manage and au
 
 ## Prerequisites
 
-- Node.js v14 or higher  
+- Node.js v18 or higher
 - MongoDB for user and log data storage  
 - ADB (Android Debug Bridge) if using the `resetbot` feature for interacting with an emulator  
 - Python 3.x installed on your system.  
@@ -75,6 +75,14 @@ The **Rise of Kingdoms Title Oracle** is a Discord bot designed to manage and au
 - **SUPERUSER_ID**: A list of comma-separated Discord IDs for users who have admin/superuser privileges.  
 - **EMULATOR_DEVICE_ID**: The ADB device ID of the emulator running Rise of Kingdoms.
 - **MONGO_URI**: The connection string for your MongoDB database.
+
+## Tests
+
+Run the automated tests with:
+
+```bash
+npm test
+```
 
 ## Error Handling
 
